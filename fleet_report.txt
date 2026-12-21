@@ -1,0 +1,16 @@
+=========================================
+      ECOFLEET PERFORMANCE REPORT        
+=========================================
+
+Total Registered Vehicles       : 0
+Total Delivery Trips Completed  : 0
+Total Distance Travelled        : 0.00 km
+Total Fuel Consumed             : 0.00 units
+Total Fuel Expenses             : Rs. 0.00
+Highest Fuel Consumption Vehicle: N/A (No trips recorded)
+
+Vehicles Requiring Maintenance:
+  - None
+
+Vehicles Below Average Efficiency (0.00 km/unit):
+  - None
